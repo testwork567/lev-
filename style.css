@@ -1,0 +1,42 @@
+body {
+    font-family: sans-serif;
+    font-size: 20px;
+}
+
+header {
+    background-color:Cyan;
+    border:3px solid Tomato;
+}
+
+h1 {
+    color: brown;
+}
+
+footer {
+    background-color:Cyan;  
+    padding: 10px;
+}
+
+footer p {
+    margin:10px;
+    background-color:rgb(255, 255, 255);
+}
+
+.popka {
+    background-color:DarkRed;
+    color: White;
+    border-radius:10px;
+}
+
+h2 {
+    color: blue;
+}
+
+main {
+    padding: 20px;
+}
+
+a {
+    text-decoration: none;
+    color:darkmagenta;
+}
